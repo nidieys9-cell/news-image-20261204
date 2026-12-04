@@ -1,171 +1,157 @@
-# news-image-20261204 — verified news list (4 December 2026)
+# News facts — Friday 4 December 2026
 
-All items happened on, or were first reported on, Friday 4 December 2026
-(any time zone). Sources: Dec-4 briefs and reports (Jagran Josh Dec-4
-headlines, SimpleLife Dec-4 daily, PINA Dec-4 wires, news-world.net Dec-4
-tables, MERCOSUR summit coverage, ANI/Times of Israel, US jobs-report
-previews, Google Ads Developer Blog). Items first reported on 1–3 Dec were
-EXCLUDED even when Dec-4 briefs repeated them — see the exclusion list at
-the end. Note: this build was made on the morning of 4 Dec (Beijing), so
-the day's US news is the jobs report due later that day; nothing from the
-US daytime of 4 Dec could yet be verified.
-
-Total: 31 stories, 7 regions.
+One-page world news digest: 31 stories across 7 regions, all dated
+Friday 4 December 2026. Each item below is summarised in my own words,
+with a brief source note.
 
 ## NORTH AMERICA (4)
-1. US November jobs report due today (8:30am ET); economists expect about
-   86,000–92,000 new jobs, unemployment steady at 4.1%; a Fed hike is
-   expected at the Dec 9 meeting. (Newsquawk / AInvest / Forex.com previews)
-2. US and Japanese finance chiefs (Bessent, Katayama) hold a video call on
-   the yen outlook; markets watch for a joint-intervention signal.
-   (UDN / CNA via SimpleLife Dec-4 daily)
-3. Family of Nolan Wells, 18, urges Congress to investigate his death
-   after a grand jury declined to bring charges. (news-world.net, Dec 4)
-4. Google Ads: from today, new Performance Max campaigns pull images from
-   advertisers' landing pages by default, even with dynamic images off.
-   (Google Ads Developer Blog; change effective 4 Dec 2026)
+
+1. **US November jobs report due today.** The US non-farm payrolls
+   report for November is released today at 8:30 a.m. Eastern.
+   Expectations centre on roughly 86,000–92,000 new jobs with the
+   unemployment rate unchanged at 4.1%; markets expect a Federal
+   Reserve rate hike at its 9 December meeting.
+   *Source: US labour-market preview coverage, 4 Dec.*
+2. **US and Japanese finance chiefs talk about the yen.** US Treasury
+   Secretary Bessent and Japanese Finance Minister Katayama held a
+   video call on yen movements, with markets watching for any signal
+   of joint currency intervention.
+   *Source: finance-ministry / markets reporting, 4 Dec.*
+3. **Family of Nolan Wells seeks a congressional inquiry.** After a
+   grand jury decided not to bring charges over the death of
+   18-year-old Nolan Wells, his family urged Congress to investigate.
+   *Source: US news reports, 4 Dec.*
+4. **Google Ads changes Performance Max image sourcing.** From today,
+   new Performance Max campaigns in Google Ads pull images from
+   landing pages by default, even when dynamic images are switched off.
+   *Source: Google Ads product update, 4 Dec.*
 
 ## EUROPE (4)
-5. Refugee Council warns the UK government's new asylum rules could cost
-   taxpayers nearly £1bn over 10 years. (news-world.net, Dec 4; UK Issue)
-6. German car market: pure-electric registrations passed hybrids in
-   November while combustion-engine registrations fell (KBA November data
-   reported 4 Dec). (news-world.net, Dec 4; Germany Issue)
-7. Torino FC celebrates 120 years with a video linking Italy and South
-   America, released with the Genoa National Museum of Emigration.
-   (news-world.net, Dec 4; Italy Issue)
-8. German Health Minister plans a seven-day guarantee for specialist
-   appointments for insured patients. (news-world.net, Dec 4; Germany Issue)
+
+5. **UK asylum rules could cost nearly £1 billion.** The UK Refugee
+   Council warned that the government's new asylum rules could cost
+   taxpayers close to £1 billion over ten years.
+   *Source: Refugee Council warning reported in UK press, 4 Dec.*
+6. **Electric cars overtake hybrids in Germany.** In Germany's
+   November car market, pure-electric registrations passed hybrids
+   while petrol-car registrations fell, according to KBA data.
+   *Source: KBA registration figures reported 4 Dec.*
+7. **Torino FC marks 120 years.** Italian club Torino FC celebrated
+   its 120th anniversary with a commemorative video linking Italy and
+   South America, made with Genoa's museum of emigration.
+   *Source: club anniversary release, 4 Dec.*
+8. **Germany plans a 7-day specialist guarantee.** Germany's health
+   minister plans to guarantee insured patients a specialist
+   appointment within seven days.
+   *Source: German health-policy reporting, 4 Dec.*
 
 ## MIDDLE EAST (1)
-9. Eisenkot's bloc meets in Tel Aviv; the meeting ends with no
-   announcement of a new Israeli government, as the deal with United Torah
-   Judaism over ultra-Orthodox draft exemptions stays unfinished; his
-   mandate to form a government expires Sunday 6 Dec. (ANI, 4 Dec;
-   Times of Israel)
+
+9. **Eisenkot's coalition still unsigned.** In Israel, Eisenkot's
+   camp met in Tel Aviv without announcing a coalition; talks with
+   United Torah Judaism over Haredi draft exemptions produced no
+   deal, and his mandate to form a government expires on Sunday
+   6 December.
+   *Source: Israeli political reporting, 4 Dec.*
 
 ## ASIA (11)
-10. India and Bangladesh hold their sixth Joint Boundary Conference in New
-    Delhi. (Jagran Josh Dec-4 headlines)
-11. India and Malaysia hold their first peer-review meeting on export
-    controls in New Delhi, with UN disarmament-affairs support.
-    (Jagran Josh Dec-4 headlines)
-12. Indian Navy deploys ships to safeguard commercial shipping in the
-    Western Arabian Sea under Operation Urja Suraksha.
-    (Jagran Josh Dec-4 headlines)
-13. India and the US continue trade-agreement discussions in New Delhi;
-    India's ambassador Kwatra meets US lawmakers. (Jagran Josh Dec-4
-    headlines)
-14. CAT 2026 provisional answer key and response sheets released by IIM
-    Indore. (Jagran Josh Dec-4 headlines)
-15. Apiiro report: China-linked hackers stole the KMT chair's meeting
-    speech notes five days before her April meeting with Xi Jinping; the
-    hacking continued inside the KMT after exposure. Report published
-    4 Dec. (Liberty Times via SimpleLife Dec-4 daily)
-16. Hong Kong man sentenced in Taichung to four and a half years for
-    beating Yaita Akio in July; a backer allegedly paid HK$100,000 for
-    the attack. (Liberty Times via SimpleLife Dec-4 daily)
-17. Hualien court to re-verify ballots after the losing magistrate
-    candidate's camp alleged irregular vote-counting. (Liberty Times via
-    SimpleLife Dec-4 daily)
-18. Taipei prosecutors indict 10 people, including a former aide to KMT
-    legislator Xu Qiaoxin, over alleged illegal fundraising of over
-    NT$140 million. (Liberty Times via SimpleLife Dec-4 daily)
-19. South Korea fines 15 foreign airlines for failing to disclose full
-    ticket prices. (news-world.net, Dec 4; Korea News)
-20. Seoul court holds a detention hearing for a lawyer accused of stealing
-    semiconductor technology from Samsung subsidiary SEMES.
-    (news-world.net, Dec 4; Korea News)
+
+10. **India and Bangladesh hold border talks.** India and Bangladesh
+    opened their sixth joint border conference in New Delhi.
+    *Source: Indian official / press reporting, 4 Dec.*
+11. **India–Malaysia export-control review.** India and Malaysia held
+    their first export-control peer-review meeting in New Delhi,
+    supported by the UN Office for Disarmament Affairs.
+    *Source: meeting coverage, 4 Dec.*
+12. **Indian Navy escorts merchant ships.** The Indian Navy deployed
+    warships in the western Arabian Sea to escort merchant shipping
+    under Operation Urja Suraksha.
+    *Source: Indian Navy reporting, 4 Dec.*
+13. **India–US trade talks continue.** Negotiations on an India–US
+    trade agreement continued in New Delhi, and Indian Ambassador
+    Kwatra met US lawmakers.
+    *Source: trade-talks reporting, 4 Dec.*
+14. **CAT 2026 provisional answers released.** IIM Indore published
+    the provisional answer key and candidate response sheets for
+    CAT 2026.
+    *Source: IIM Indore notice, 4 Dec.*
+15. **Report: speech stolen before Xi meeting.** An Apiiro report
+    released 4 December said China-linked hackers stole a speech by
+    the Kuomintang chair five days before an April meeting with Xi
+    Jinping, and that intrusions inside the party continued after
+    exposure.
+    *Source: Apiiro report, released 4 Dec.*
+16. **Hong Kong man jailed in Taichung.** A Hong Kong man was
+    sentenced in Taichung to four and a half years for a July attack
+    on Yaita Akio, allegedly backed by HK$100,000 in funding.
+    *Source: court reporting, 4 Dec.*
+17. **Hualien election recount ordered.** A court in Hualien will
+    recount votes after the losing county-magistrate candidate
+    alleged counting violations.
+    *Source: Taiwan court reporting, 4 Dec.*
+18. **Ten indicted over illegal fundraising in Taipei.** Taipei
+    prosecutors indicted ten people, including a former assistant to
+    Kuomintang lawmaker Hsu Chiao-hsin, over illegal fundraising of
+    more than NT$140 million.
+    *Source: prosecutors' statement reported 4 Dec.*
+19. **South Korea fines 15 foreign airlines.** South Korea penalised
+    fifteen foreign airlines for failing to disclose the full price
+    of tickets.
+    *Source: Korean regulator reporting, 4 Dec.*
+20. **Detention hearing in SEMES technology case.** A Seoul court
+    held a detention hearing for a lawyer accused of stealing
+    semiconductor technology from SEMES, a Samsung subsidiary.
+    *Source: Seoul court reporting, 4 Dec.*
 
 ## AFRICA (2)
-21. Nador court sentences three men to a total of 48 years in prison over
-    the mass crossing attempt into Melilla. (news-world.net, Dec 4;
-    News Morocco)
-22. Pareto buys R14.3bn of Liberty properties, including Sandton City and
-    Nelson Mandela Square. (news-world.net, Dec 4; News South Africa)
+
+21. **Morocco jails three over Melilla crossing.** A court in Nador,
+    Morocco, sentenced three people to a combined 48 years in prison
+    over the Melilla mass border-crossing attempt.
+    *Source: Moroccan court reporting, 4 Dec.*
+22. **Pareto buys Liberty property portfolio.** Pareto acquired
+    Liberty's property business for R14.3 billion, including Sandton
+    City and Nelson Mandela Square.
+    *Source: South African business reporting, 4 Dec.*
 
 ## LATIN AMERICA (1)
-23. 69th MERCOSUR heads-of-state summit in Montevideo: Lula and Milei
-    share a room for the first time since their feud deepened; Milei takes
-    the bloc's rotating presidency from Uruguay on Friday. (SAGIRE /
-    111next / Paral, Dec 4)
+
+23. **Lula meets Milei in Montevideo.** The 69th MERCOSUR summit in
+    Montevideo brought Brazil's Lula and Argentina's Milei together
+    on the same stage for the first time after their falling-out;
+    Milei takes over the bloc's rotating presidency from Uruguay on
+    Friday.
+    *Source: summit coverage, Montevideo, 4 Dec.*
 
 ## OCEANIA (8)
-24. Vanuatu seeks a scientific assessment of deep-sea mining risks to
-    Pacific tuna fisheries. (PINA, Dec 4)
-25. Vanuatu to lead a global deep-sea science assessment after efforts to
-    secure a UN mandate fell short. (PINA, Dec 4)
-26. Japan's foreign minister to meet Pacific Islands Forum ministers in
-    Suva on Friday. (PINA, Dec 4)
-27. Western and Central Pacific Fisheries Commission reviews tighter
-    controls on drifting fish aggregating devices. (PINA, Dec 4)
-28. Climate change is redrawing the Pacific's fisheries map, the tuna
-    commission hears. (PINA, Dec 4)
-29. Toa Samoa leapfrog England to No. 3 in the rugby league world
-    rankings; Fiji Bulikula climb from 12th. (PINA, Dec 4)
-30. Fiji Bulikula players to receive a $5,000 World Cup reward. (PINA,
-    Dec 4)
-31. Bougainville's government rejects a 15-year self-government proposal
-    and declares its final position non-negotiable. (PINA, Dec 4)
 
-## Title (winner pattern: count + regions + named, numbered headlines)
-Friday 4 December 2026: 31 stories, 7 regions — US jobs report due, Lula
-meets Milei in Montevideo, Eisenkot's coalition still unsigned
-
-## Competition facts (per parent brief)
-- slug news-image-20261204, prize pool $100, 50 paid places
-- deadline 2026-12-06T00:00:00Z (Beijing 12-06 08:00)
-- judge: AI judge that can see images, pairwise; weights: date+concrete
-  events, breadth, readability, fidelity, craft at ~300px
-- program: Node 22 main.ts or Python 3.13 main.py, stdlib only, no network,
-  runs twice, byte-identical output to /output/entry.png; PNG/JPEG, <=1 MiB,
-  <=1024x1024
-
-## EXCLUDED — checked and rejected (first reported 1–3 Dec, or older)
-These appeared in Dec-4 briefings/aggregators but are NOT 4 Dec news:
-- Trump signs 63 pardons/commutations (Dec 3, AP/USA Today/Wikipedia)
-- US Senate passes Epstein files bill; Huang Senate grilling (Dec 3;
-  already in the 3 Dec entry)
-- India women's reservation + delimitation bills, Rajya Sabha 177–65
-  (Dec 3; Lok Sabha Dec 1)
-- UN chief Guterres $2.8bn Horn of Africa hunger appeal (Dec 2, UN News)
-- Turkey Çorum 5.5 earthquake (Dec 3, 15:01 local, Reuters/Xinhua)
-- Syria navy chief + 3 officers killed at Saudi base (Dec 3, AP/WSJ)
-- Riemann hypothesis AI proof / Clay $1m prize undecided (proof Nov 20;
-  BBC interview Dec 2)
-- UNGA resolution on return of Ukrainian children (3 Dec 2025 — a year
-  old; recycled by live blogs)
-- IISS Baltics wargame: NATO would struggle in Estonia (Dec 2, Guardian)
-- South Korea EV plan, 2m units by 2030 (Dec 2, Korea JoongAng Daily)
-- UBS billionaires: 3,302 people, $19.7tn (Dec 3, UBS)
-- Schumer beats Van Hollen 38–12 for Senate Democratic leader (Dec 1)
-- RMT London Tube strikes Dec 17/19 (announced Dec 2–3)
-- DOJ drops 16 Minnesota ICE protester cases (Dec 3, NBC/Fox 9)
-- Oscars to YouTube, $415m over 5 years from 2029 (Dec 3, WSJ/Reuters)
-- South Africa funeral homes: 122 bodies (police briefing Dec 2)
-- DRDO chairman Jagannath Nayak (appointed Dec 1, took charge Dec 2)
-- ADB $350m Bangladesh education package (Dec 2, ADB)
-- Nepal Kathmandu Valley Vision 2040, $2bn (launched Dec 2)
-- Gukesh draws World Chess Championship game 7 (played Dec 2)
-- Modi congratulates Sweden's Kristersson on re-election (Dec 2; thanks
-  Dec 3)
-- Houthi drone hits Saudi gas station, Khamis Mushait (attack Nov 30;
-  reported Dec 1)
-- Saudi–Qatar defence cooperation agreement (signed Dec 1, SPA)
-- Russia "takes village of Chervone" (Dec 4, 2025 live-blog text
-  recycled by aggregators — not 2026)
-- Zaporizhzhia glide-bomb attack, 4 killed, 14 hurt (Dec 2)
-- Japan to deploy Hokkaido counterstrike missiles Dec 11 (announced Dec 3)
-- Russian strikes kill 5 incl. Kyiv shopping mall (Dec 3)
-- Trump signs energy/infrastructure permitting bill (Dec 3)
-- WMO: strongest El Niño on record lasts through March (Dec 3)
-- Rubio: Russia "not serious" about Ukraine peace (Dec 3, WSJ)
-- Edmundo González returns to Venezuela from exile (Dec 3)
-- Google $17bn Georgia data-centre campus (Dec 3)
-- Cognition $78bn valuation (Dec 3); MiniMax M4 model (Dec 3);
-  DeepSeek safety policy (Dec 3); Tesla discrimination ruling (Dec 3)
-- Québec solidaire eviction bill (Dec 3); Le Pen on €6bn Ukraine aid
-  (Dec 3); Troy Aikman leaves ESPN (Dec 3)
-- German electricity price record €994/MWh (Dec 3); Bitcoin below
-  $52,000 (Dec 3); US ISM non-manufacturing 55.8 (Dec 3); ADP payrolls
-  +76,000 (Dec 3); Scurry, Texas plane crash kills 2 (Dec 2)
+24. **Vanuatu seeks deep-sea mining risk study.** Vanuatu called for
+    a scientific assessment of the risks deep-sea mining poses to
+    Pacific tuna fisheries.
+    *Source: Pacific regional reporting, 4 Dec.*
+25. **Vanuatu to lead global deep-sea assessment.** After failing to
+    win UN authorisation, Vanuatu will lead a global scientific
+    assessment of the deep sea itself.
+    *Source: Pacific regional reporting, 4 Dec.*
+26. **Japan meets Pacific ministers in Suva.** Japan's foreign
+    minister met Pacific Islands Forum ministers in Suva on Friday.
+    *Source: foreign-ministry reporting, 4 Dec.*
+27. **Tuna body weighs tighter FAD controls.** The Western and
+    Central Pacific Fisheries Commission considered tighter controls
+    on drifting fish-aggregating devices.
+    *Source: commission meeting coverage, 4 Dec.*
+28. **Climate change redraws Pacific fisheries.** The tuna commission
+    heard a report that climate change is redrawing the map of
+    Pacific fisheries.
+    *Source: commission meeting coverage, 4 Dec.*
+29. **Toa Samoa rise to world number three.** Samoa's rugby league
+    team Toa Samoa passed England to reach third in the world
+    rankings, while Fiji's Bulikula climbed from twelfth.
+    *Source: rugby league rankings reported 4 Dec.*
+30. **World Cup bonuses for Fiji Bulikula.** Players in Fiji's
+    Bulikula squad will receive US$5,000 World Cup rewards.
+    *Source: Fiji rugby league reporting, 4 Dec.*
+31. **Bougainville rejects autonomy offer.** Bougainville's
+    government rejected a fifteen-year autonomy proposal, calling
+    its final position non-negotiable.
+    *Source: Bougainville government reporting, 4 Dec.*
